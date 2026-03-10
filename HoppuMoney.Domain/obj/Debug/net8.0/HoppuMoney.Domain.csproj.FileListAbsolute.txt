@@ -1,0 +1,124 @@
+G:\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Domain.deps.json
+G:\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Domain.dll
+G:\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Domain.pdb
+G:\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.GeneratedMSBuildEditorConfig.editorconfig
+G:\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.AssemblyInfoInputs.cache
+G:\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.AssemblyInfo.cs
+G:\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.csproj.CoreCompileInputs.cache
+G:\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.dll
+G:\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\refint\HoppuMoney.Domain.dll
+G:\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.pdb
+G:\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\ref\HoppuMoney.Domain.dll
+G:\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.csproj.AssemblyReference.cache
+G:\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Entities.dll
+G:\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Entities.pdb
+G:\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMon.02A71F7A.Up2Date
+G:\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Infrastructure.dll
+G:\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Models.dll
+G:\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Infrastructure.pdb
+G:\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Models.pdb
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Domain.deps.json
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Domain.runtimeconfig.json
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Domain.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Domain.pdb
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Entities.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Infrastructure.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Models.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Entities.pdb
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Infrastructure.pdb
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Models.pdb
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.csproj.AssemblyReference.cache
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.GeneratedMSBuildEditorConfig.editorconfig
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.AssemblyInfoInputs.cache
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.AssemblyInfo.cs
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.csproj.CoreCompileInputs.cache
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMon.02A71F7A.Up2Date
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\refint\HoppuMoney.Domain.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.pdb
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.genruntimeconfig.cache
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\ref\HoppuMoney.Domain.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Domain.deps.json
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Domain.runtimeconfig.json
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Domain.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Domain.pdb
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Entities.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Infrastructure.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Models.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Entities.pdb
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Infrastructure.pdb
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Models.pdb
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.csproj.AssemblyReference.cache
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.AssemblyInfoInputs.cache
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.AssemblyInfo.cs
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.csproj.CoreCompileInputs.cache
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMon.02A71F7A.Up2Date
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\refint\HoppuMoney.Domain.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.pdb
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.genruntimeconfig.cache
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\ref\HoppuMoney.Domain.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Domain.deps.json
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Domain.runtimeconfig.json
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Domain.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Domain.pdb
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Entities.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Infrastructure.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Models.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Entities.pdb
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Infrastructure.pdb
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Models.pdb
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.csproj.AssemblyReference.cache
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.GeneratedMSBuildEditorConfig.editorconfig
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.AssemblyInfoInputs.cache
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.AssemblyInfo.cs
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.csproj.CoreCompileInputs.cache
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMon.02A71F7A.Up2Date
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\refint\HoppuMoney.Domain.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.pdb
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.genruntimeconfig.cache
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\ref\HoppuMoney.Domain.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Domain.deps.json
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Domain.runtimeconfig.json
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Domain.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Domain.pdb
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Entities.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Infrastructure.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Models.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Entities.pdb
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Infrastructure.pdb
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Models.pdb
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.csproj.AssemblyReference.cache
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.GeneratedMSBuildEditorConfig.editorconfig
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.AssemblyInfoInputs.cache
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.AssemblyInfo.cs
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.csproj.CoreCompileInputs.cache
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMon.02A71F7A.Up2Date
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\refint\HoppuMoney.Domain.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.pdb
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.genruntimeconfig.cache
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\ref\HoppuMoney.Domain.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Domain.deps.json
+E:\dotnet\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Domain.runtimeconfig.json
+E:\dotnet\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Domain.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Domain.pdb
+E:\dotnet\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Entities.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Infrastructure.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Models.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Entities.pdb
+E:\dotnet\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Infrastructure.pdb
+E:\dotnet\HoppuMoney\HoppuMoney.Domain\bin\Debug\net8.0\HoppuMoney.Models.pdb
+E:\dotnet\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.csproj.AssemblyReference.cache
+E:\dotnet\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\dotnet\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.AssemblyInfoInputs.cache
+E:\dotnet\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.AssemblyInfo.cs
+E:\dotnet\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.csproj.CoreCompileInputs.cache
+E:\dotnet\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMon.02A71F7A.Up2Date
+E:\dotnet\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\refint\HoppuMoney.Domain.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.pdb
+E:\dotnet\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\HoppuMoney.Domain.genruntimeconfig.cache
+E:\dotnet\HoppuMoney\HoppuMoney.Domain\obj\Debug\net8.0\ref\HoppuMoney.Domain.dll

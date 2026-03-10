@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "sQMZFGSD06MWViQmHhZIRpLKvCLJGnJHWZ9w8rRwDvg=",
+  "Source": "HoppuMoney.Api",
+  "BasePath": "_content/HoppuMoney.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

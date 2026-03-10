@@ -1,0 +1,1081 @@
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\appsettings.Development.json
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\appsettings.json
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Api.staticwebassets.endpoints.json
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Api.exe
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Api.deps.json
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Api.runtimeconfig.json
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Api.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Api.pdb
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Azure.Core.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Azure.Identity.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Humanizer.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Build.Locator.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.OpenApi.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Mono.TextTemplating.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.ClientModel.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.CodeDom.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Composition.Convention.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Composition.Hosting.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Composition.Runtime.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Composition.TypedParts.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Drawing.Common.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Formats.Asn1.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.IO.Pipelines.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Memory.Data.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Runtime.Caching.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Security.Permissions.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Text.Json.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Windows.Extensions.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Entities.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Entities.pdb
+G:\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.csproj.AssemblyReference.cache
+G:\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.GeneratedMSBuildEditorConfig.editorconfig
+G:\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.AssemblyInfoInputs.cache
+G:\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.AssemblyInfo.cs
+G:\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.csproj.CoreCompileInputs.cache
+G:\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.MvcApplicationPartsAssemblyInfo.cs
+G:\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.MvcApplicationPartsAssemblyInfo.cache
+G:\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\scopedcss\bundle\HoppuMoney.Api.styles.css
+G:\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\staticwebassets.build.json
+G:\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\staticwebassets.development.json
+G:\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+G:\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\staticwebassets\msbuild.HoppuMoney.Api.Microsoft.AspNetCore.StaticWebAssets.props
+G:\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\staticwebassets\msbuild.HoppuMoney.Api.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+G:\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\staticwebassets\msbuild.build.HoppuMoney.Api.props
+G:\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.HoppuMoney.Api.props
+G:\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.HoppuMoney.Api.props
+G:\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\staticwebassets.pack.json
+G:\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+G:\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMon.7B519636.Up2Date
+G:\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.dll
+G:\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\refint\HoppuMoney.Api.dll
+G:\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.pdb
+G:\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.genruntimeconfig.cache
+G:\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\ref\HoppuMoney.Api.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Domain.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Infrastructure.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Models.dll
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Domain.pdb
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Infrastructure.pdb
+G:\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Models.pdb
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\appsettings.Development.json
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Api.staticwebassets.endpoints.json
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\appsettings.json
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Api.exe
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Api.deps.json
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Api.runtimeconfig.json
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Api.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Api.pdb
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Azure.Core.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Azure.Identity.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Humanizer.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Build.Locator.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.OpenApi.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Mono.TextTemplating.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Npgsql.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.ClientModel.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.CodeDom.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Composition.Convention.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Composition.Hosting.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Composition.Runtime.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Composition.TypedParts.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Drawing.Common.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Formats.Asn1.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.IO.Pipelines.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Memory.Data.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Runtime.Caching.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Security.Permissions.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Text.Json.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Windows.Extensions.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Domain.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Entities.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Infrastructure.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Models.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Domain.pdb
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Entities.pdb
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Infrastructure.pdb
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Models.pdb
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.csproj.AssemblyReference.cache
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.GeneratedMSBuildEditorConfig.editorconfig
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.AssemblyInfoInputs.cache
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.AssemblyInfo.cs
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.csproj.CoreCompileInputs.cache
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.MvcApplicationPartsAssemblyInfo.cs
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.MvcApplicationPartsAssemblyInfo.cache
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\scopedcss\bundle\HoppuMoney.Api.styles.css
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\staticwebassets.build.json
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\staticwebassets.development.json
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\staticwebassets\msbuild.HoppuMoney.Api.Microsoft.AspNetCore.StaticWebAssets.props
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\staticwebassets\msbuild.HoppuMoney.Api.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\staticwebassets\msbuild.build.HoppuMoney.Api.props
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.HoppuMoney.Api.props
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.HoppuMoney.Api.props
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\staticwebassets.pack.json
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMon.7B519636.Up2Date
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\refint\HoppuMoney.Api.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.pdb
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.genruntimeconfig.cache
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\ref\HoppuMoney.Api.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\appsettings.Development.json
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\appsettings.json
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Api.exe
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Api.deps.json
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Api.runtimeconfig.json
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Api.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Api.pdb
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Azure.Core.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Azure.Identity.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Humanizer.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Build.Locator.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Npgsql.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.ClientModel.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.CodeDom.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Formats.Asn1.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.IO.Pipelines.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Memory.Data.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Text.Json.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Domain.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Entities.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Infrastructure.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Models.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Domain.pdb
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Entities.pdb
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Infrastructure.pdb
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Models.pdb
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.csproj.AssemblyReference.cache
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.GeneratedMSBuildEditorConfig.editorconfig
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.AssemblyInfoInputs.cache
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.AssemblyInfo.cs
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.csproj.CoreCompileInputs.cache
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.MvcApplicationPartsAssemblyInfo.cs
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.MvcApplicationPartsAssemblyInfo.cache
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\staticwebassets.build.json
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\staticwebassets.development.json
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\staticwebassets\msbuild.HoppuMoney.Api.Microsoft.AspNetCore.StaticWebAssets.props
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\staticwebassets\msbuild.build.HoppuMoney.Api.props
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.HoppuMoney.Api.props
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.HoppuMoney.Api.props
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\staticwebassets.pack.json
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\scopedcss\bundle\HoppuMoney.Api.styles.css
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMon.7B519636.Up2Date
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\refint\HoppuMoney.Api.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.pdb
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.genruntimeconfig.cache
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\ref\HoppuMoney.Api.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.ObjectPool.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.ObjectPool.dll
+F:\ASP.Net MVC\hoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+F:\ASP.Net MVC\hoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\appsettings.Development.json
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\appsettings.json
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Api.exe
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Api.deps.json
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Api.runtimeconfig.json
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Api.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Api.pdb
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Azure.Core.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Azure.Identity.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Humanizer.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Build.Locator.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.ObjectPool.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.OpenApi.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Mono.TextTemplating.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Npgsql.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.ClientModel.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.CodeDom.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Composition.Convention.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Composition.Hosting.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Composition.Runtime.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Composition.TypedParts.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Drawing.Common.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Formats.Asn1.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.IO.Pipelines.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Memory.Data.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Runtime.Caching.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Security.Permissions.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Text.Json.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Windows.Extensions.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Domain.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Entities.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Infrastructure.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Models.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Domain.pdb
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Entities.pdb
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Infrastructure.pdb
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Models.pdb
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.csproj.AssemblyReference.cache
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.GeneratedMSBuildEditorConfig.editorconfig
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.AssemblyInfoInputs.cache
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.AssemblyInfo.cs
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.csproj.CoreCompileInputs.cache
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.MvcApplicationPartsAssemblyInfo.cs
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.MvcApplicationPartsAssemblyInfo.cache
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\staticwebassets.build.json
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\staticwebassets.development.json
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\staticwebassets\msbuild.HoppuMoney.Api.Microsoft.AspNetCore.StaticWebAssets.props
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\staticwebassets\msbuild.build.HoppuMoney.Api.props
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.HoppuMoney.Api.props
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.HoppuMoney.Api.props
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\staticwebassets.pack.json
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\scopedcss\bundle\HoppuMoney.Api.styles.css
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMon.7B519636.Up2Date
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\refint\HoppuMoney.Api.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.pdb
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.genruntimeconfig.cache
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\ref\HoppuMoney.Api.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\appsettings.Development.json
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\appsettings.json
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Api.exe
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Api.deps.json
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Api.runtimeconfig.json
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Api.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Api.pdb
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Azure.Core.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Azure.Identity.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Humanizer.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Build.Locator.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.ObjectPool.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.OpenApi.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Mono.TextTemplating.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Npgsql.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.ClientModel.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.CodeDom.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Composition.Convention.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Composition.Hosting.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Composition.Runtime.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Composition.TypedParts.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Drawing.Common.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Formats.Asn1.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.IO.Pipelines.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Memory.Data.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Runtime.Caching.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Security.Permissions.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Text.Json.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Windows.Extensions.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Domain.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Entities.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Infrastructure.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Models.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Domain.pdb
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Entities.pdb
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Infrastructure.pdb
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Models.pdb
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.csproj.AssemblyReference.cache
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.GeneratedMSBuildEditorConfig.editorconfig
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.AssemblyInfoInputs.cache
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.AssemblyInfo.cs
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.csproj.CoreCompileInputs.cache
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.MvcApplicationPartsAssemblyInfo.cs
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.MvcApplicationPartsAssemblyInfo.cache
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\staticwebassets.build.json
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\staticwebassets.development.json
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\staticwebassets\msbuild.HoppuMoney.Api.Microsoft.AspNetCore.StaticWebAssets.props
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\staticwebassets\msbuild.build.HoppuMoney.Api.props
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.HoppuMoney.Api.props
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.HoppuMoney.Api.props
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\staticwebassets.pack.json
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\scopedcss\bundle\HoppuMoney.Api.styles.css
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMon.7B519636.Up2Date
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\refint\HoppuMoney.Api.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.pdb
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.genruntimeconfig.cache
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\ref\HoppuMoney.Api.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\appsettings.Development.json
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\appsettings.json
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Api.staticwebassets.endpoints.json
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Api.exe
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Api.deps.json
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Api.runtimeconfig.json
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Api.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Api.pdb
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Azure.Core.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Azure.Identity.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Humanizer.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Build.Locator.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.ObjectPool.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.OpenApi.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Mono.TextTemplating.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Npgsql.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.ClientModel.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.CodeDom.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Composition.Convention.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Composition.Hosting.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Composition.Runtime.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Composition.TypedParts.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Drawing.Common.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Formats.Asn1.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.IO.Pipelines.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Memory.Data.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Runtime.Caching.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Security.Permissions.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Text.Json.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\System.Windows.Extensions.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Domain.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Entities.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Infrastructure.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Models.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Domain.pdb
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Entities.pdb
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Infrastructure.pdb
+E:\dotnet\HoppuMoney\HoppuMoney.Api\bin\Debug\net8.0\HoppuMoney.Models.pdb
+E:\dotnet\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.csproj.AssemblyReference.cache
+E:\dotnet\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\rpswa.dswa.cache.json
+E:\dotnet\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.GeneratedMSBuildEditorConfig.editorconfig
+E:\dotnet\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.AssemblyInfoInputs.cache
+E:\dotnet\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.AssemblyInfo.cs
+E:\dotnet\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.csproj.CoreCompileInputs.cache
+E:\dotnet\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.MvcApplicationPartsAssemblyInfo.cs
+E:\dotnet\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.MvcApplicationPartsAssemblyInfo.cache
+E:\dotnet\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\rjimswa.dswa.cache.json
+E:\dotnet\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+E:\dotnet\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+E:\dotnet\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\scopedcss\bundle\HoppuMoney.Api.styles.css
+E:\dotnet\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\staticwebassets.build.json
+E:\dotnet\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\staticwebassets.build.json.cache
+E:\dotnet\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\staticwebassets.development.json
+E:\dotnet\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\dotnet\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+E:\dotnet\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMon.7B519636.Up2Date
+E:\dotnet\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\refint\HoppuMoney.Api.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.pdb
+E:\dotnet\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\HoppuMoney.Api.genruntimeconfig.cache
+E:\dotnet\HoppuMoney\HoppuMoney.Api\obj\Debug\net8.0\ref\HoppuMoney.Api.dll

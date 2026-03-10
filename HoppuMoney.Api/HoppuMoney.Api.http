@@ -1,0 +1,6 @@
+@HoppuMoney.Api_HostAddress = http://localhost:5079
+
+GET {{HoppuMoney.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

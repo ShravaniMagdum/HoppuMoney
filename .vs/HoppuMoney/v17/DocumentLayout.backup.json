@@ -1,0 +1,241 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\dotnet\\HoppuMoney\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BDADDD28-E064-491B-BC51-66FC03E0EA55}|HoppuMoney.Domain\\HoppuMoney.Domain.csproj|e:\\dotnet\\hoppumoney\\hoppumoney.domain\\utilities\\domainextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDADDD28-E064-491B-BC51-66FC03E0EA55}|HoppuMoney.Domain\\HoppuMoney.Domain.csproj|solutionrelative:hoppumoney.domain\\utilities\\domainextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1BAB942-68D0-40EB-BF7D-65B59FBA1662}|HoppuMoney.Api\\HoppuMoney.Api.csproj|e:\\dotnet\\hoppumoney\\hoppumoney.api\\controllers\\medicineintakelogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1BAB942-68D0-40EB-BF7D-65B59FBA1662}|HoppuMoney.Api\\HoppuMoney.Api.csproj|solutionrelative:hoppumoney.api\\controllers\\medicineintakelogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63CA84C3-7C0B-4063-BEB2-F72F212A3B0C}|HoppuMoney.Entities\\HoppuMoney.Entities.csproj|e:\\dotnet\\hoppumoney\\hoppumoney.entities\\medicineintakelog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63CA84C3-7C0B-4063-BEB2-F72F212A3B0C}|HoppuMoney.Entities\\HoppuMoney.Entities.csproj|solutionrelative:hoppumoney.entities\\medicineintakelog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63CA84C3-7C0B-4063-BEB2-F72F212A3B0C}|HoppuMoney.Entities\\HoppuMoney.Entities.csproj|e:\\dotnet\\hoppumoney\\hoppumoney.entities\\customermedicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63CA84C3-7C0B-4063-BEB2-F72F212A3B0C}|HoppuMoney.Entities\\HoppuMoney.Entities.csproj|solutionrelative:hoppumoney.entities\\customermedicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDADDD28-E064-491B-BC51-66FC03E0EA55}|HoppuMoney.Domain\\HoppuMoney.Domain.csproj|e:\\dotnet\\hoppumoney\\hoppumoney.domain\\services\\imedicineintakelogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDADDD28-E064-491B-BC51-66FC03E0EA55}|HoppuMoney.Domain\\HoppuMoney.Domain.csproj|solutionrelative:hoppumoney.domain\\services\\imedicineintakelogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDADDD28-E064-491B-BC51-66FC03E0EA55}|HoppuMoney.Domain\\HoppuMoney.Domain.csproj|e:\\dotnet\\hoppumoney\\hoppumoney.domain\\services\\icustomermealtimeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDADDD28-E064-491B-BC51-66FC03E0EA55}|HoppuMoney.Domain\\HoppuMoney.Domain.csproj|solutionrelative:hoppumoney.domain\\services\\icustomermealtimeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1BAB942-68D0-40EB-BF7D-65B59FBA1662}|HoppuMoney.Api\\HoppuMoney.Api.csproj|e:\\dotnet\\hoppumoney\\hoppumoney.api\\controllers\\customermealtimecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1BAB942-68D0-40EB-BF7D-65B59FBA1662}|HoppuMoney.Api\\HoppuMoney.Api.csproj|solutionrelative:hoppumoney.api\\controllers\\customermealtimecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63CA84C3-7C0B-4063-BEB2-F72F212A3B0C}|HoppuMoney.Entities\\HoppuMoney.Entities.csproj|e:\\dotnet\\hoppumoney\\hoppumoney.entities\\hoppumoneycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63CA84C3-7C0B-4063-BEB2-F72F212A3B0C}|HoppuMoney.Entities\\HoppuMoney.Entities.csproj|solutionrelative:hoppumoney.entities\\hoppumoneycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63CA84C3-7C0B-4063-BEB2-F72F212A3B0C}|HoppuMoney.Entities\\HoppuMoney.Entities.csproj|e:\\dotnet\\hoppumoney\\hoppumoney.entities\\customermealtime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63CA84C3-7C0B-4063-BEB2-F72F212A3B0C}|HoppuMoney.Entities\\HoppuMoney.Entities.csproj|solutionrelative:hoppumoney.entities\\customermealtime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87032BFE-9C7A-4429-BF5F-32C0EF341525}|HoppuMoney.Models\\HoppuMoney.Models.csproj|e:\\dotnet\\hoppumoney\\hoppumoney.models\\output\\medicinemasteroutput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87032BFE-9C7A-4429-BF5F-32C0EF341525}|HoppuMoney.Models\\HoppuMoney.Models.csproj|solutionrelative:hoppumoney.models\\output\\medicinemasteroutput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87032BFE-9C7A-4429-BF5F-32C0EF341525}|HoppuMoney.Models\\HoppuMoney.Models.csproj|e:\\dotnet\\hoppumoney\\hoppumoney.models\\input\\customermealtimeinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87032BFE-9C7A-4429-BF5F-32C0EF341525}|HoppuMoney.Models\\HoppuMoney.Models.csproj|solutionrelative:hoppumoney.models\\input\\customermealtimeinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87032BFE-9C7A-4429-BF5F-32C0EF341525}|HoppuMoney.Models\\HoppuMoney.Models.csproj|e:\\dotnet\\hoppumoney\\hoppumoney.models\\output\\customermealtimeoutput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87032BFE-9C7A-4429-BF5F-32C0EF341525}|HoppuMoney.Models\\HoppuMoney.Models.csproj|solutionrelative:hoppumoney.models\\output\\customermealtimeoutput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87032BFE-9C7A-4429-BF5F-32C0EF341525}|HoppuMoney.Models\\HoppuMoney.Models.csproj|e:\\dotnet\\hoppumoney\\hoppumoney.models\\input\\medicinemasterinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87032BFE-9C7A-4429-BF5F-32C0EF341525}|HoppuMoney.Models\\HoppuMoney.Models.csproj|solutionrelative:hoppumoney.models\\input\\medicinemasterinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 242,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CustomerMedicine.cs",
+              "DocumentMoniker": "E:\\dotnet\\HoppuMoney\\HoppuMoney.Entities\\CustomerMedicine.cs",
+              "RelativeDocumentMoniker": "HoppuMoney.Entities\\CustomerMedicine.cs",
+              "ToolTip": "E:\\dotnet\\HoppuMoney\\HoppuMoney.Entities\\CustomerMedicine.cs",
+              "RelativeToolTip": "HoppuMoney.Entities\\CustomerMedicine.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA7wA4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T04:26:31.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MedicineIntakeLog.cs",
+              "DocumentMoniker": "E:\\dotnet\\HoppuMoney\\HoppuMoney.Entities\\MedicineIntakeLog.cs",
+              "RelativeDocumentMoniker": "HoppuMoney.Entities\\MedicineIntakeLog.cs",
+              "ToolTip": "E:\\dotnet\\HoppuMoney\\HoppuMoney.Entities\\MedicineIntakeLog.cs",
+              "RelativeToolTip": "HoppuMoney.Entities\\MedicineIntakeLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T04:25:38.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IMedicineIntakeLogService.cs",
+              "DocumentMoniker": "E:\\dotnet\\HoppuMoney\\HoppuMoney.Domain\\Services\\IMedicineIntakeLogService.cs",
+              "RelativeDocumentMoniker": "HoppuMoney.Domain\\Services\\IMedicineIntakeLogService.cs",
+              "ToolTip": "E:\\dotnet\\HoppuMoney\\HoppuMoney.Domain\\Services\\IMedicineIntakeLogService.cs",
+              "RelativeToolTip": "HoppuMoney.Domain\\Services\\IMedicineIntakeLogService.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAowGIAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T15:44:29.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MedicineIntakeLogController.cs",
+              "DocumentMoniker": "E:\\dotnet\\HoppuMoney\\HoppuMoney.Api\\Controllers\\MedicineIntakeLogController.cs",
+              "RelativeDocumentMoniker": "HoppuMoney.Api\\Controllers\\MedicineIntakeLogController.cs",
+              "ToolTip": "E:\\dotnet\\HoppuMoney\\HoppuMoney.Api\\Controllers\\MedicineIntakeLogController.cs",
+              "RelativeToolTip": "HoppuMoney.Api\\Controllers\\MedicineIntakeLogController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAmwCYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T15:44:44.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DomainExtensions.cs",
+              "DocumentMoniker": "E:\\dotnet\\HoppuMoney\\HoppuMoney.Domain\\Utilities\\DomainExtensions.cs",
+              "RelativeDocumentMoniker": "HoppuMoney.Domain\\Utilities\\DomainExtensions.cs",
+              "ToolTip": "E:\\dotnet\\HoppuMoney\\HoppuMoney.Domain\\Utilities\\DomainExtensions.cs",
+              "RelativeToolTip": "HoppuMoney.Domain\\Utilities\\DomainExtensions.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T10:52:19.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CustomerMealTimeController.cs",
+              "DocumentMoniker": "E:\\dotnet\\HoppuMoney\\HoppuMoney.Api\\Controllers\\CustomerMealTimeController.cs",
+              "RelativeDocumentMoniker": "HoppuMoney.Api\\Controllers\\CustomerMealTimeController.cs",
+              "ToolTip": "E:\\dotnet\\HoppuMoney\\HoppuMoney.Api\\Controllers\\CustomerMealTimeController.cs",
+              "RelativeToolTip": "HoppuMoney.Api\\Controllers\\CustomerMealTimeController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T10:51:38.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HoppuMoneyContext.cs",
+              "DocumentMoniker": "E:\\dotnet\\HoppuMoney\\HoppuMoney.Entities\\HoppuMoneyContext.cs",
+              "RelativeDocumentMoniker": "HoppuMoney.Entities\\HoppuMoneyContext.cs",
+              "ToolTip": "E:\\dotnet\\HoppuMoney\\HoppuMoney.Entities\\HoppuMoneyContext.cs",
+              "RelativeToolTip": "HoppuMoney.Entities\\HoppuMoneyContext.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAADwv1YAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T10:48:07.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ICustomerMealTimeService.cs",
+              "DocumentMoniker": "E:\\dotnet\\HoppuMoney\\HoppuMoney.Domain\\Services\\ICustomerMealTimeService.cs",
+              "RelativeDocumentMoniker": "HoppuMoney.Domain\\Services\\ICustomerMealTimeService.cs",
+              "ToolTip": "E:\\dotnet\\HoppuMoney\\HoppuMoney.Domain\\Services\\ICustomerMealTimeService.cs",
+              "RelativeToolTip": "HoppuMoney.Domain\\Services\\ICustomerMealTimeService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T10:46:58.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CustomerMealTimeOutput.cs",
+              "DocumentMoniker": "E:\\dotnet\\HoppuMoney\\HoppuMoney.Models\\Output\\CustomerMealTimeOutput.cs",
+              "RelativeDocumentMoniker": "HoppuMoney.Models\\Output\\CustomerMealTimeOutput.cs",
+              "ToolTip": "E:\\dotnet\\HoppuMoney\\HoppuMoney.Models\\Output\\CustomerMealTimeOutput.cs",
+              "RelativeToolTip": "HoppuMoney.Models\\Output\\CustomerMealTimeOutput.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T10:30:38.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CustomerMealTimeInput.cs",
+              "DocumentMoniker": "E:\\dotnet\\HoppuMoney\\HoppuMoney.Models\\Input\\CustomerMealTimeInput.cs",
+              "RelativeDocumentMoniker": "HoppuMoney.Models\\Input\\CustomerMealTimeInput.cs",
+              "ToolTip": "E:\\dotnet\\HoppuMoney\\HoppuMoney.Models\\Input\\CustomerMealTimeInput.cs",
+              "RelativeToolTip": "HoppuMoney.Models\\Input\\CustomerMealTimeInput.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T10:29:17.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MedicineMasterOutput.cs",
+              "DocumentMoniker": "E:\\dotnet\\HoppuMoney\\HoppuMoney.Models\\Output\\MedicineMasterOutput.cs",
+              "RelativeDocumentMoniker": "HoppuMoney.Models\\Output\\MedicineMasterOutput.cs",
+              "ToolTip": "E:\\dotnet\\HoppuMoney\\HoppuMoney.Models\\Output\\MedicineMasterOutput.cs",
+              "RelativeToolTip": "HoppuMoney.Models\\Output\\MedicineMasterOutput.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T10:28:53.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MedicineMasterInput.cs",
+              "DocumentMoniker": "E:\\dotnet\\HoppuMoney\\HoppuMoney.Models\\Input\\MedicineMasterInput.cs",
+              "RelativeDocumentMoniker": "HoppuMoney.Models\\Input\\MedicineMasterInput.cs",
+              "ToolTip": "E:\\dotnet\\HoppuMoney\\HoppuMoney.Models\\Input\\MedicineMasterInput.cs",
+              "RelativeToolTip": "HoppuMoney.Models\\Input\\MedicineMasterInput.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T10:28:22.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CustomerMealTime.cs",
+              "DocumentMoniker": "E:\\dotnet\\HoppuMoney\\HoppuMoney.Entities\\CustomerMealTime.cs",
+              "RelativeDocumentMoniker": "HoppuMoney.Entities\\CustomerMealTime.cs",
+              "ToolTip": "E:\\dotnet\\HoppuMoney\\HoppuMoney.Entities\\CustomerMealTime.cs",
+              "RelativeToolTip": "HoppuMoney.Entities\\CustomerMealTime.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T10:27:23.2Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

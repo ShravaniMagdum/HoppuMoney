@@ -1,0 +1,14 @@
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Entities\bin\Release\net8.0\HoppuMoney.Entities.deps.json
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Entities\bin\Release\net8.0\HoppuMoney.Entities.runtimeconfig.json
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Entities\bin\Release\net8.0\HoppuMoney.Entities.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Entities\bin\Release\net8.0\HoppuMoney.Entities.pdb
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Entities\obj\Release\net8.0\HoppuMoney.Entities.csproj.AssemblyReference.cache
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Entities\obj\Release\net8.0\HoppuMoney.Entities.GeneratedMSBuildEditorConfig.editorconfig
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Entities\obj\Release\net8.0\HoppuMoney.Entities.AssemblyInfoInputs.cache
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Entities\obj\Release\net8.0\HoppuMoney.Entities.AssemblyInfo.cs
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Entities\obj\Release\net8.0\HoppuMoney.Entities.csproj.CoreCompileInputs.cache
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Entities\obj\Release\net8.0\HoppuMoney.Entities.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Entities\obj\Release\net8.0\refint\HoppuMoney.Entities.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Entities\obj\Release\net8.0\HoppuMoney.Entities.pdb
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Entities\obj\Release\net8.0\HoppuMoney.Entities.genruntimeconfig.cache
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Entities\obj\Release\net8.0\ref\HoppuMoney.Entities.dll

@@ -1,0 +1,86 @@
+F:\Hoppu Money Projects\.net\HoppuMoney 19-2 all entities\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.GeneratedMSBuildEditorConfig.editorconfig
+F:\Hoppu Money Projects\.net\HoppuMoney 19-2 all entities\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.AssemblyInfoInputs.cache
+F:\Hoppu Money Projects\.net\HoppuMoney 19-2 all entities\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.AssemblyInfo.cs
+F:\Hoppu Money Projects\.net\HoppuMoney 19-2 all entities\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.csproj.CoreCompileInputs.cache
+G:\HoppuMoney\HoppuMoney.Entities\bin\Debug\net8.0\HoppuMoney.Entities.deps.json
+G:\HoppuMoney\HoppuMoney.Entities\bin\Debug\net8.0\HoppuMoney.Entities.dll
+G:\HoppuMoney\HoppuMoney.Entities\bin\Debug\net8.0\HoppuMoney.Entities.pdb
+G:\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.csproj.AssemblyReference.cache
+G:\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.GeneratedMSBuildEditorConfig.editorconfig
+G:\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.AssemblyInfoInputs.cache
+G:\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.AssemblyInfo.cs
+G:\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.csproj.CoreCompileInputs.cache
+G:\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.dll
+G:\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\refint\HoppuMoney.Entities.dll
+G:\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.pdb
+G:\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\ref\HoppuMoney.Entities.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Entities\bin\Debug\net8.0\HoppuMoney.Entities.deps.json
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Entities\bin\Debug\net8.0\HoppuMoney.Entities.runtimeconfig.json
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Entities\bin\Debug\net8.0\HoppuMoney.Entities.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Entities\bin\Debug\net8.0\HoppuMoney.Entities.pdb
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.csproj.AssemblyReference.cache
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.GeneratedMSBuildEditorConfig.editorconfig
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.AssemblyInfoInputs.cache
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.AssemblyInfo.cs
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.csproj.CoreCompileInputs.cache
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\refint\HoppuMoney.Entities.dll
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.pdb
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.genruntimeconfig.cache
+F:\ASP.Net MVC\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\ref\HoppuMoney.Entities.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Entities\bin\Debug\net8.0\HoppuMoney.Entities.deps.json
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Entities\bin\Debug\net8.0\HoppuMoney.Entities.runtimeconfig.json
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Entities\bin\Debug\net8.0\HoppuMoney.Entities.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Entities\bin\Debug\net8.0\HoppuMoney.Entities.pdb
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.csproj.AssemblyReference.cache
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.GeneratedMSBuildEditorConfig.editorconfig
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.AssemblyInfoInputs.cache
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.AssemblyInfo.cs
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.csproj.CoreCompileInputs.cache
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\refint\HoppuMoney.Entities.dll
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.pdb
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.genruntimeconfig.cache
+D:\HoppuMoney\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\ref\HoppuMoney.Entities.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Entities\bin\Debug\net8.0\HoppuMoney.Entities.deps.json
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Entities\bin\Debug\net8.0\HoppuMoney.Entities.runtimeconfig.json
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Entities\bin\Debug\net8.0\HoppuMoney.Entities.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Entities\bin\Debug\net8.0\HoppuMoney.Entities.pdb
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.csproj.AssemblyReference.cache
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.GeneratedMSBuildEditorConfig.editorconfig
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.AssemblyInfoInputs.cache
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.AssemblyInfo.cs
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.csproj.CoreCompileInputs.cache
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\refint\HoppuMoney.Entities.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.pdb
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.genruntimeconfig.cache
+F:\Dreamwings-Solutions\Medicine Reminder Project\05-02-2026 shravani\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\ref\HoppuMoney.Entities.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Entities\bin\Debug\net8.0\HoppuMoney.Entities.deps.json
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Entities\bin\Debug\net8.0\HoppuMoney.Entities.runtimeconfig.json
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Entities\bin\Debug\net8.0\HoppuMoney.Entities.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Entities\bin\Debug\net8.0\HoppuMoney.Entities.pdb
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.csproj.AssemblyReference.cache
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.GeneratedMSBuildEditorConfig.editorconfig
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.AssemblyInfoInputs.cache
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.AssemblyInfo.cs
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.csproj.CoreCompileInputs.cache
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\refint\HoppuMoney.Entities.dll
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.pdb
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.genruntimeconfig.cache
+F:\Dreamwings-Solutions\Medicine Reminder Project\Flutter\Latest\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\ref\HoppuMoney.Entities.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Entities\bin\Debug\net8.0\HoppuMoney.Entities.deps.json
+E:\dotnet\HoppuMoney\HoppuMoney.Entities\bin\Debug\net8.0\HoppuMoney.Entities.runtimeconfig.json
+E:\dotnet\HoppuMoney\HoppuMoney.Entities\bin\Debug\net8.0\HoppuMoney.Entities.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Entities\bin\Debug\net8.0\HoppuMoney.Entities.pdb
+E:\dotnet\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.csproj.AssemblyReference.cache
+E:\dotnet\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.GeneratedMSBuildEditorConfig.editorconfig
+E:\dotnet\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.AssemblyInfoInputs.cache
+E:\dotnet\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.AssemblyInfo.cs
+E:\dotnet\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.csproj.CoreCompileInputs.cache
+E:\dotnet\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\refint\HoppuMoney.Entities.dll
+E:\dotnet\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.pdb
+E:\dotnet\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\HoppuMoney.Entities.genruntimeconfig.cache
+E:\dotnet\HoppuMoney\HoppuMoney.Entities\obj\Debug\net8.0\ref\HoppuMoney.Entities.dll
